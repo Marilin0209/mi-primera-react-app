@@ -1,0 +1,26 @@
+.counter-buttons{
+
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    width: 100%;
+    background-color:darkgreen;
+    color:white;
+
+    button{
+        width: 32px;
+        background-color: rgb(240, 247, 247);
+        color:rgb(3, 53, 28);
+        display: flex;
+        justify-content: center;
+    }
+
+
+};
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
